@@ -4,7 +4,7 @@ A simple digital card for doctors and private clinics. A patient scans one QR co
 
 No app to install. No login. It works in any phone browser.
 
-**Live demo:** https://YOUR-USERNAME.github.io/doctor-card-demo/
+**Live demo:** https://rajaabbasali.github.io/doctor-card-demo/
 
 | Opening screen | Options | Booking |
 |---|---|---|
